@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us | Loan Finance</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f5f7fa;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:#0047AB;
+    color:#fff;
+    padding:40px 20px;
+    text-align:center;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:50px auto;
+}
+
+.about{
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    gap:40px;
+}
+
+.about-text{
+    flex:1;
+}
+
+.about-text h2{
+    color:#0047AB;
+    margin-bottom:20px;
+    font-size:34px;
+}
+
+.about-text p{
+    margin-bottom:15px;
+    font-size:17px;
+}
+
+.about-image{
+    flex:1;
+}
+
+.about-image img{
+    width:100%;
+    border-radius:10px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+.section-title{
+    text-align:center;
+    margin:70px 0 40px;
+    color:#0047AB;
+    font-size:32px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#fff;
+    padding:30px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    color:#0047AB;
+    margin-bottom:15px;
+}
+
+.team{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+    margin-top:30px;
+}
+
+.member{
+    background:#fff;
+    text-align:center;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.member img{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    margin-bottom:15px;
+}
+
+.member h3{
+    color:#0047AB;
+}
+
+.member p{
+    color:#777;
+}
+
+footer{
+    margin-top:60px;
+    background:#0047AB;
+    color:#fff;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+.about{
+    flex-direction:column;
+}
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>About Us</h1>
+    <p>Your Trusted Partner for Home & Personal Loans</p>
+</header>
+
+<div class="container">
+
+<div class="about">
+
+<div class="about-text">
+<h2>Who We Are</h2>
+
+<p>
+We are a trusted financial platform dedicated to helping customers make informed loan decisions.
+Our mission is to provide easy-to-use loan calculators, transparent financial information, and expert guidance for home loans and personal loans.
+</p>
+
+<p>
+Whether you are buying your dream home or managing your personal financial needs, we are committed to making the loan process simple, fast, and stress-free.
+</p>
+
+<p>
+Our goal is to empower individuals with accurate EMI calculations, financial planning tools, and trusted resources to achieve their financial goals.
+</p>
+
+</div>
+
+<div class="about-image">
+<img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=700" alt="Finance">
+</div>
+
+</div>
+
+<h2 class="section-title">Why Choose Us?</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🏠 Easy Home Loans</h3>
+<p>Quick EMI calculation with accurate loan estimates and repayment details.</p>
+</div>
+
+<div class="card">
+<h3>💰 Personal Loans</h3>
+<p>Simple tools to calculate personal loan EMI and total repayment amount.</p>
+</div>
+
+<div class="card">
+<h3>🔒 Secure Platform</h3>
+<p>Your information remains safe and protected with secure technology.</p>
+</div>
+
+<div class="card">
+<h3>📞 Customer Support</h3>
+<p>Our dedicated support team is ready to help you with your financial queries.</p>
+</div>
+
+</div>
+
+<h2 class="section-title">Our Team</h2>
+
+<div class="team">
+
+<div class="member">
+<img src="https://randomuser.me/api/portraits/men/32.jpg">
+<h3>Rahul Sharma</h3>
+<p>Founder & CEO</p>
+</div>
+
+<div class="member">
+<img src="https://randomuser.me/api/portraits/women/45.jpg">
+<h3>Priya Verma</h3>
+<p>Financial Advisor</p>
+</div>
+
+<div class="member">
+<img src="https://randomuser.me/api/portraits/men/50.jpg">
+<h3>Amit Kumar</h3>
+<p>Loan Specialist</p>
+</div>
+
+</div>
+
+</div>
+
+<footer>
+© 2026 Loan Finance. All Rights Reserved.
+</footer>
+
+</body>
+</html>

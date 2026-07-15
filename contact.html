@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us | Loan Finance</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f7fb;
+    color:#333;
+}
+
+header{
+    background:#004aad;
+    color:#fff;
+    text-align:center;
+    padding:40px 20px;
+}
+
+header h1{
+    font-size:40px;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:50px auto;
+    display:flex;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+.contact-info,
+.contact-form{
+    flex:1;
+    min-width:320px;
+    background:#fff;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+h2{
+    color:#004aad;
+    margin-bottom:20px;
+}
+
+.info{
+    margin-bottom:20px;
+}
+
+.info h3{
+    margin-bottom:8px;
+    color:#004aad;
+}
+
+.info p{
+    color:#555;
+    line-height:1.6;
+}
+
+form input,
+form textarea{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    font-size:16px;
+}
+
+form textarea{
+    resize:vertical;
+    min-height:120px;
+}
+
+button{
+    width:100%;
+    padding:14px;
+    background:#004aad;
+    color:#fff;
+    border:none;
+    border-radius:5px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#003580;
+}
+
+.map{
+    width:90%;
+    max-width:1200px;
+    margin:40px auto;
+}
+
+iframe{
+    width:100%;
+    height:350px;
+    border:none;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+footer{
+    background:#004aad;
+    color:#fff;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+@media(max-width:768px){
+.container{
+    flex-direction:column;
+}
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>Contact Us</h1>
+<p>We're here to help with your Home Loan and Personal Loan queries.</p>
+</header>
+
+<div class="container">
+
+<div class="contact-info">
+
+<h2>Get In Touch</h2>
+
+<div class="info">
+<h3>📍 Office Address</h3>
+<p>123 Business Park,<br>
+Gurgaon, Haryana 122001,<br>
+India</p>
+</div>
+
+<div class="info">
+<h3>📞 Phone</h3>
+<p>+91 98765 43210</p>
+</div>
+
+<div class="info">
+<h3>📧 Email</h3>
+<p>support@loanfinance.com</p>
+</div>
+
+<div class="info">
+<h3>🕒 Working Hours</h3>
+<p>
+Monday - Saturday<br>
+9:00 AM - 6:00 PM
+</p>
+</div>
+
+</div>
+
+<div class="contact-form">
+
+<h2>Send Us a Message</h2>
+
+<form onsubmit="return sendMessage()">
+
+<input type="text" id="name" placeholder="Your Name" required>
+
+<input type="email" id="email" placeholder="Your Email" required>
+
+<input type="tel" id="phone" placeholder="Phone Number" required>
+
+<input type="text" id="subject" placeholder="Subject" required>
+
+<textarea id="message" placeholder="Write your message..." required></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</div>
+
+</div>
+
+<div class="map">
+
+<iframe
+src="https://www.google.com/maps?q=Gurgaon,Haryana&output=embed">
+</iframe>
+
+</div>
+
+<footer>
+© 2026 Loan Finance. All Rights Reserved.
+</footer>
+
+<script>
+function sendMessage(){
+
+let name=document.getElementById("name").value;
+
+alert("Thank you " + name + "! Your message has been submitted successfully.");
+
+return false;
+}
+</script>
+
+</body>
+</html>
